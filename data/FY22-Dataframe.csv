@@ -1,0 +1,119 @@
+City,Account,Amount,Recipient,Project,Subcommittee,Gateway,Year
+Marlborough,Community Facilities ,26838,United Way of Tri County,Marlborough Community Covered Food Pantry,AG,0,22
+Boston,NOAA—ORF,1000000,New England Aquarium,New England Aquarium Ocean Research Programs,CJS,0,22
+Worcester,NOAA—ORF,500000,Worcester State University,Diversity and Inclusion in STEM Initiative,CJS,1,22
+Saugus,COPS Tech,1000000,Town of Saugus ,Town of Saugus Public Safety Communication Enhancements,CJS,0,22
+Essex,OJP-Byrne,850000,STAR Program (Supporting Transitions and Reentry),Essex County Sheriff's Department,CJS,0,22
+Haverhill,OJP-Byrne,500000,"UTEC, Inc.",Supports for Proven Risk Youth and Young Adults in Haverhill,CJS,1,22
+Paxton,OJP-Byrne,1075000,Anna Maria College,Public Safety Professionals Training Initiatieve,CJS,0,22
+Boston,OJP-Byrne,250000,Boston Medical Center,Boston Medical Center Violence Intervention Advocacy Program,CJS,0,22
+Boston,OJP-Byrne,678000,"Roca, Inc.",Behavioral Health Intervention Services,CJS,0,22
+Springfield,SSMS,750000,Springfield Museums Corportation,Springfield Science Museum Upgrades,CJS,1,22
+Newburyport,Operation and Maintenance,240000,US Army Corps of Engineers,Merrimack Spur Jetty,EWD,0,22
+Amherst,Energy Efficiency and Renewable Energy,995000,University of Massachusetts Amherst,Grid Resilience and Equity in the Energy Transitions ,EWD,0,22
+Boston,Salaries and Expenses ,377000,Bunker Hill Community College,BHCC Enterprise Center for Entrepreneurship and Training (ECET),FSGG,0,22
+Worcester,Salaries and Expenses ,300000,"Creative Hub Worcester, Inc. ",Creative Hub Community Art Center,FSGG,1,22
+Lowell,Salaries and Expenses ,1000000,Entrepreneurship for All,Entrepreneurship for All,FSGG,1,22
+Boston,Pre-Disaster Mitigation,1650000,City of Boston,Design & Permitting for Open Space and Resiliency Improvements Project in Joe Moakley Park ,HS,0,22
+Chelsea,Pre-Disaster Mitigation,800000,City of Chelsea,Mill Creek Restoration & Resilience Project,HS,1,22
+Chelsea,Pre-Disaster Mitigation,750000,City of Chelsea Department of Housing and Community Development,Island End River Area Flood Resilience Project,HS,1,22
+Newburyport,Pre-Disaster Mitigation,2250000,City of Newburyport ,City of Newburyport Bulkhead Renovation Project,HS,0,22
+Woburn,Pre-Disaster Mitigation,262500,City of Woburn,Hurld Park Green Infrastructure Project,HS,0,22
+North Attleborough,Pre-Disaster Mitigation,1500000,Town of North Attleborough,North Attleborough’s Ten-Mile River Dredging Project to Mitigate Flooding,HS,0,22
+Somerset,Pre-Disaster Mitigation,975000,Town of Somerset,Somerset Emergency Dam Improvements,HS,0,22
+Boston,STAG-Clean Water SRF,400000,"Charles River Watershed Association, Inc.",Charles River Flood Model,IERA,0,22
+Somerville,STAG-Clean Water SRF,2500000,City of Somerville,Poplar Street Pump Station Project,IERA,0,22
+Waltham,STAG-Clean Water SRF,280000,City of Waltham,Waltham Embassy Parking Lot Project ,IERA,0,22
+Westfield,STAG-Clean Water SRF,1000000,City of Westfield ,Water Treatment Plant Building Upgrades,IERA,1,22
+Lawrence,STAG-Clean Water SRF,352000,Merrimack River Watershed Council,Merrimack River Hot Spot Detection and Green Infrastructure Solutions,IERA,1,22
+Agawam,STAG-Clean Water SRF,740000,Town of Agawam,Main Street Sewage Main and Slope Stabilization Project ,IERA,0,22
+Hull,STAG-Clean Water SRF,2000000,Town of Hull,Pump Station 9 Replacement,IERA,0,22
+Tyngsborough,STAG-Clean Water SRF,869000,Tyngsborough Sewer Department,Sewer Phase 3 Project,IERA,0,22
+Aquinnah,STAG-Clean Water SRF,800000,Wampanoag Tribe of Gay Head (Aquinnah),Administration Building Connection to Waste Water Treatment Plant,IERA,0,22
+Malden,STAG-Clean Water SRF,3360000,City of Malden, Lead Line Replacement Program,IERA,1,22
+Norton,STAG-Clean Water SRF,1475000,Norton Water & Sewer Department,Source Water Well Replacement Project,IERA,0,22
+Hopedale,STAG-Clean Water SRF,2000000,Town of Hopedale,Water Supply And Storage Enhancement Project,IERA,0,22
+Medway,STAG-Clean Water SRF,2750000,Town of Medway,Central Water Treatment Facility Improvements,IERA,0,22
+Plainville,STAG-Clean Water SRF,1500000,Town of Plainville,Water System Capacity Expansion Project,IERA,0,22
+Ipswich,STAG-Clean Water SRF,3280000,Town of Ipswich,Town Hill Water Storage Tank Replacement,IERA,0,22
+Sturbridge,STAG-Clean Water SRF,1085000,Town of Sturbridge,Water Main Improvements,IERA,0,22
+Pittsfield,Historic Preservation Fund,500000,Springside House in Pittsfield,"Rehabilitation and Revitalization, Save America’s Treasures",IERA,1,22
+Wakefield,Highway Infrastructure Programs,1200000,nan,Design and Construction of the Wakefield Broadway Commuter Rail Crossing,THUD,0,22
+Peabody,Highway Infrastructure Programs,1200000,nan,Border to Boston Trail Engineering and Design,THUD,1,22
+Cambridge,Highway Infrastructure Programs,958218,nan,"Separated Bicycle Lane Network Build Out, Cambridge",THUD,0,22
+Stow,Highway Infrastructure Programs,750000,nan,Assabet River Rail Trail extension—Stow,THUD,0,22
+Medford,Highway Infrastructure Programs,500000,nan,Wellington Greenway Phase IV,THUD,0,22
+Framingham,Highway Infrastructure Programs,220000,nan,Chris Walsh Aqueduct Trail Connectivity Project,THUD,0,22
+Northampton,Highway Infrastructure Programs,3600000,nan,City of Northampton—Rocky Hill Greenway Shared Use Trail,THUD,0,22
+Revere,Transit Infrastructure Grants,4000000,MassDOT,Wonderland Multimodal Connnector,THUD,1,22
+Salem,Transit Infrastructure Grants,372000,City of Salem,South Salem Commuter Rail Stop,THUD,1,22
+Boston,Community Development Fund,1000000,"Vietnam Veterans Workshop, Inc.",Facility modifications and upgrades to the New England Center and Home for Veterans,THUD,0,22
+Lowell,Community Development Fund,750000,City of Lowell,LeLacheur Baseball Park Rehabilitation,THUD,1,22
+Fitchburg,Community Development Fund,750000,"Making Opportunity Count, Inc.",Fitchburg Early Education Center,THUD,1,22
+Boston,Community Development Fund,1000000,Boys & Girls Clubs of Dorchester ,Boys & Girls Clubs of Dorchester-Martin Richard Foundation construction of a community fieldhouse and outdoor athletic and recreational facilities,THUD,0,22
+Athol,Community Development Fund,1047542,LaunchSpace Inc,Pleasant Street Elementary School Reutilization (Athol),THUD,0,22
+Northampton,Community Development Fund,2500000,Northampton Community Arts Trust,33 Hawley St Project,THUD,0,22
+Boston,Community Development Fund,1750000,Boston Housing Authority,Community Opportunity Center Mary Ellen McCormack Housing Development,THUD,0,22
+Beverly,Community Development Fund,700000,Harborlight Community Partners,Harborlight Community Partners Affordable Housing,THUD,0,22
+Gloucester,Community Development Fund,786892,"The Open Door/Cape Ann Food Pantry, Inc.",Open Door Expansion of North Shore Hunger Network,THUD,0,22
+Springfield,Community Development Fund,3000000,City of Springfield,Forest Park Horticultural Plan,THUD,1,22
+Leominster,Community Development Fund,110000,Spanish American Center Inc.,Spanish American Center Food Truck and Refrigerated Van,THUD,1,22
+Fall River,Community Development Fund,1500000,City of Fall River,City of Fall River Urban Renewal Plan Parking Lot and Facility Improvements,THUD,1,22
+Attleboro,Community Development Fund,2000000,"New Hope, Inc.",Framing the Future: construction of a new domestic violence shelter,THUD,1,22
+Springfield,Community Development Fund,450000,Springfield Urban League,Camp Atwater,THUD,1,22
+Adams,Community Development Fund,1000000,Town of Adams,Greylock Glen Outdoor Center,THUD,0,22
+Springfield,Community Development Fund,1000000,Revitalize Community Development Corporation,GreenNFit Neighborhood Revitalization Program,THUD,1,22
+Lawrence,Community Development Fund,1000000,"Lawrence CommunityWorks, Inc.","DyeWorks Building Redevelopment at Union Crossing in Lawrence, MA",THUD,1,22
+Worcester,Community Development Fund,1000000,"New Garden Park, Inc.",Greendale Revitalization Initiative,THUD,1,22
+Aquinnah,Community Development Fund,1800000,Wampanoag Tribe of Gay Head (Aquinnah),Wampanoag Tribe of Gay Head Aquinnah Affordable Housing,THUD,0,22
+Somerville,Community Development Fund,1873000,City of Somerville,Interstate 93 Public Housing Environmental Health Equity Project,THUD,0,22
+Boston,Community Development Fund,2000000,The Trustees of Reservations,"Piers Park III, Creating a Climate Resilient Community Park in East Boston",THUD,0,22
+Hatfield,Community Development Fund,3000000,"The Food Bank of Western Massachusetts, Inc.",The Food Bank of Western Massachusetts Distribution Center and Headquarters,THUD,0,22
+Boston,Community Development Fund,4000000,Roxbury Community College,"Dudley House- Reclaim, Rename, Repurpose",THUD,0,22
+Worcester,Community Development Fund,3000000,Worcester Regional Strategic Opportunities Foundation,Worcester Station Improvements and Food Hub,THUD,1,22
+Fall River,Employment and Training Administration,500000,Bristol County Chamber Foundation,Bristol County Chamber Foundation Workforce Development Activities,LHHSE,1,22
+Boston,Employment and Training Administration,1000000,City of Boston,"Short-term training programs, including stipends",LHHSE,0,22
+Boston,Employment and Training Administration,750000,Jewish Vocational Service,Workforce development program expansion,LHHSE,0,22
+Chelsea,Employment and Training Administration,300000,Chelsea Collaborative,Workforce Development Initiative,LHHSE,1,22
+Cambridge,Health Resources and Services Administration,4627000,Cambridge Public Health Commission,Facilities and Equipment,LHHSE,0,22
+N/A,Health Resources and Services Administration,1500000,Cape Cod Healthcare,Electronic Health Records Initiative,LHHSE,0,22
+Worcester,Health Resources and Services Administration,975000,"Centro Las Americas, Inc. ",Teleheath and Electronic Records Initiative,LHHSE,1,22
+Northampton,Health Resources and Services Administration,670000,Cooley Dickinson Hospital,Facilities and Equipment,LHHSE,0,22
+Boston,Health Resources and Services Administration,1000000,The Dimock Center,Facilities and Equipment,LHHSE,0,22
+Chelsea,Health Resources and Services Administration,4500000,East Boston Neighborhood Health Center,Facilities and Equipment,LHHSE,1,22
+Worcester,Health Resources and Services Administration,1000000,Edward M. Kennedy Community Health Center,Interpreter Services Program,LHHSE,1,22
+Boston,Health Resources and Services Administration,1000000,Gavin Foundation,Facilities and Equipment,LHHSE,0,22
+Lawrence,Health Resources and Services Administration,2000000,Greater Lawrence Family Health Center,Facilities and Equipment,LHHSE,1,22
+New Bedford,Health Resources and Services Administration,2000000,Greater New Bedford Community Health Center,Facilities and Equipment,LHHSE,1,22
+Taunton,Health Resources and Services Administration,500000,Manet Community Health Center,Facilities and Equipment,LHHSE,1,22
+Danvers,Health Resources and Services Administration,900000,North Shore Community College,Facilities and Equipment,LHHSE,0,22
+Salem,Health Resources and Services Administration,1000000,North Shore Community Health,Facilities and Equipment,LHHSE,1,22
+Harwich,Health Resources and Services Administration,250000,Outer Cape Health Services,Facilities and Equipment,LHHSE,0,22
+New Bedford,Health Resources and Services Administration,975000,St. Luke's Hospital,Facilities and Equipment,LHHSE,1,22
+Randolph,Health Resources and Services Administration,1000000,Town of Randolph,Facilities and Equipment,LHHSE,0,22
+Boston,Health Resources and Services Administration,1350000,University of Massachusetts Boston,Facilities and Equipment,LHHSE,0,22
+Worcester,Health Resources and Services Administration,305000,Veterans Inc,Facilities and Equipment,LHHSE,1,22
+Franklin,Substance Abuse and Mental Health Services Administration,200000,Franklin County Opioid Task Force,Support individuals recovering from substance abuse reentering the workforce,LHHSE,0,22
+Lawrence,Substance Abuse and Mental Health Services Administration,1000000,Greater Lawrence Family Health Center,Mental and Behavioral Healthcare Services,LHHSE,1,22
+N/A,Substance Abuse and Mental Health Services Administration,1650000,Massachusetts Executive Office for Health and Human Services,Provide Behavioral Health Crisis and Urgent Care Services to Middlesex County,LHHSE,0,22
+Wilbraham,Substance Abuse and Mental Health Services Administration,100000,Rick's Place,Grief Support Services,LHHSE,0,22
+Worcester,Substance Abuse and Mental Health Services Administration,430000,Veterans Inc,Behavioral Health Services for Veterans and Their Families,LHHSE,1,22
+Boston,Administration for Children and Families,700000,Greater Boston Legal Services,Legal Services to Low-Income Families,LHHSE,0,22
+Boston,Elementary and Secondary Education,1000000,Edward M. Kennedy Institute for the United States Senate,Civics Education,LHHSE,0,22
+Boston,Elementary and Secondary Education,250000,Mass Audubon,Environmental Education Program,LHHSE,0,22
+South Hadley,Elementary and Secondary Education,250000,Mt. Holyoke College,Teacher Professional Development in Social and Emotional Learning and Mental Health Needs,LHHSE,0,22
+Brockton,Elementary and Secondary Education,800000,Old Colony YMCA,Early Education Curriculum and Teacher Training,LHHSE,1,22
+Randolph,Elementary and Secondary Education,275000,Town of Randolph,Culturally Relevant Digital Literacy,LHHSE,0,22
+Milton,Elementary and Secondary Education,100000,Town of Milton,Assessment Resources and Instructional Tools,LHHSE,0,22
+Boston,Higher Education,300000,Benjamin Franklin Institute of Technology,"Certificate Program, Including Equipment",LHHSE,0,22
+Pittsfield,Higher Education,350000,Berkshire Community College,Technology and Equipment,LHHSE,1,22
+Bridgewater,Higher Education,2000000,Bridgewater State University,"Cybersecurity Education and Training Program, Including Equipment",LHHSE,0,22
+Fall River,Higher Education,2000000,Bristol Community College,Curriculum Development and Equipment,LHHSE,1,22
+Barnstable,Higher Education,1950000,Cape Cod Community College,"Aviation Program, Including Equipment",LHHSE,1,22
+Framingham,Higher Education,600000,Framingham State University,"An Early College Program, Including Partnership With Middle and High Schools",LHHSE,0,22
+Greenfield,Higher Education,98000,Greenfield Community College,Purchase of Health Occupations Training Equipment and Technology,LHHSE,0,22
+Bourne,Higher Education,1000000,Massachusetts Maritime Academy,Equipment and Program Development,LHHSE,0,22
+Worcester,Higher Education,975000,Quinsigamond Community College,Technology,LHHSE,1,22
+Amherst,Higher Education,1000000,University of Massachusetts Amherst,"Robotics Program, Including Scholarships",LHHSE,0,22
+Lowell,Higher Education,500000,University of Massachusetts Lowell,Student Support Services for First Generation Students,LHHSE,1,22
+Worcester,Higher Education,1000000,Worcester State University,Dual Enrollment Activities,LHHSE,1,22

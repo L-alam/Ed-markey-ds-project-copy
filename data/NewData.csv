@@ -1,0 +1,204 @@
+Unnamed: 0,City,Account,Amount,Location,Recipient,Project,Gateway,Lat,Long
+0,Deerfield,"Rural Community Facilities Pro-
+gram",1000000,"Deerfield, MA",Town of Deerfield,1888 Building Project,0,42.5442595,-72.6044771
+1,Bernardston,"Rural Community Facilities Pro-
+gram",1000000,"Bernardson,
+MA",Town of Bernardston,Bernardston Fire Station,0,42.6707598,-72.5474737
+2,Ashfield,"Rural Community Facilities Pro-
+gram",1000000,"Ashfield, MA","Double Edge Theatre Project, Inc.",Double Edge Theatre Community Center,0,42.5260396,-72.7909151
+3,Goshen,"Rural Community Facilities Pro-
+gram",1000000,"Goshen, MA",Town of Goshen,Goshen Highway Facility,0,42.4417472,-72.8000366
+4,Chester,"Rural Community Facilities Pro-
+gram",1000000,"Chesterfield,
+MA",Hilltown CDC,Hilltown CDC Food Hub,0,42.2791281,-72.9801282
+5,Lee,"Rural Community Facilities Pro-
+gram",1000000,"Lee, MA",Town of Lee,"LeeandStockbridgeCombinedPublicSafety
+Building",0,42.3073477,-73.2504911
+6,Southbridge,"Rural Community Facilities Pro-
+gram",1000000,"Southbridge,
+MA",Town of Southbridge,Southbridge Fire Station Construction,0,42.075191,-72.0331938
+7,Berlin,"Rural Community Facilities Pro-
+gram",400000,"Berlin, MA",Town of Berlin,Public Safety Radio Project Phase III,0,42.3813665,-71.6372642
+8,Boston,NIST—STRS,963000,"Boston, MA",Northeastern University,Nubian Square Life Sciences Community Laboratory,0,42.3554334,-71.060511
+9,Essex,OJP—Byrne,922000,"Suffolk County, Essex County,_x000D_Hampden County, and_x000D_Middlesex County, MA","Roca, Inc.",Managing Trauma in Corrections (MTC),0,42.6320389,-70.7828255
+10,Hingham,COPS Tech,963000,"Hingham, MA",South Shore Regional Emergency Communications_x000D_Center,SouthShoreRegionalEmergencyCommunications_x000D_Center Dispatch System Improvements Project,0,42.2417669,-70.8897676
+11,Melrose,Federal Assistance-PDM,1000000,MA,City of Melrose,LebanonandSylvanStreetStormwaterManage-_x000D_ment System,0,42.4564323,-71.064182
+12,Sudbury,Federal Assistance-EOC,500000,MA,Town of Sudbury,Town of Sudbury Emergency Operations Center,0,42.3834278,-71.4161725
+13,Quincy,Federal Assistance-PDM,450000,MA,City of Quincy,Sea Wall along Manet Ave in Houghs Neck,1,42.2509914,-71.0037374
+14,Easton,Federal Assistance-EOC,200000,MA,Town of Easton,TownofEastonPublicSafetyPublicWorks_x000D_Facilities Replacement Project,0,42.0245442,-71.1286594
+15,Weymouth,Federal Assistance-PDM,1383069,MA,Weymouth,ClimateResilientNeighborhoodintheCoastal_x000D_Fort Point Road Community,0,42.2212188,-70.9391625
+16,Cambridge,Federal Assistance-PDM,1000000,MA,City of Cambridge,Cambridge Community Center Resilience Hub,0,42.3656347,-71.1040018
+17,Everett,Federal Assistance-PDM,123413,MA,City of Everett,Island End River Flood Resilience Project,1,42.40843,-71.0536625
+18,Chelsea,Federal Assistance-PDM,1000000,MA,City of Chelsea,Mill Creek Resilience Project,1,42.3912241,-71.0369301
+19,Eastham,STAG—Clean Water State_x000D_Revolving Fund,959752,"Easthampton, MA",City of Easthampton,CityofEasthamptonforWaterInfrastructureUp-_x000D_grade,0,41.8301081,-69.973907
+20,Fall River,STAG—Clean Water State_x000D_Revolving Fund,959752,"Fall River, MA",City of Fall River,City of Fall River for Ferry Street Sewer Pump Sta-_x000D_tion Rehabilitation Project,1,41.7019134,-71.1552733
+21,Methuen,STAG—Clean Water State_x000D_Revolving Fund,959752,"Methuen, MA","City of Methuen, Department of Public Works",City of Methuen for Infrastructure and Drainage Im-_x000D_provements at Old Ferry Road Industrial Area,1,42.7262016,-71.1908924
+22,Salem,STAG—Clean Water State_x000D_Revolving Fund,959752,"Salem, MA",City of Salem,City of Salem for Trunk Sewer Upgrades,1,42.5195292,-70.8967226
+23,Belchertown,STAG—Clean Water State_x000D_Revolving Fund,928000,"Belchertown, MA",Pioneer Valley Planning Commission,PioneerValleyPlanningCommissionforTownof_x000D_Belchertown Water Project,0,42.2772732,-72.4007966
+24,Arlington,STAG—Clean Water State_x000D_Revolving Fund,959757,"Arlington, MA",Town of Arlington,TownofArlingtonforStormwaterManagement_x000D_Project,0,42.4153739,-71.1564428
+25,Barnstable,STAG—Clean Water State_x000D_Revolving Fund,959752,"Hyannis, MA",Town of Barnstable,Town of Barnstable for Centerville Village Sewer Ex-_x000D_pansion Project,1,41.7016936,-70.3036163
+26,Foxborough,STAG—Clean Water State_x000D_Revolving Fund,959752,"Foxborough, MA",Town of Foxborough,Town of Foxborough for Walnut Street Sewer Project,0,42.0653768,-71.2478308
+27,Norfolk,STAG—Clean Water State_x000D_Revolving Fund,959752,"Norfolk, MA",Town of Norfolk,TownofNorfolkforTownCenterPackageSewer_x000D_Plant,0,42.1538607,-71.1828015
+28,Spencer,STAG—Clean Water State_x000D_Revolving Fund,959752,"Spencer, MA",Town of Spencer,TownofSpencerforSewerCollectionSystemUp-_x000D_grades,0,42.2436316,-71.9934879
+29,Swansea,STAG—Clean Water State_x000D_Revolving Fund,959752,"Swansea, MA",Town of Swansea,Town of Swansea for Construction of Route 6 Cor-_x000D_ridor Sewer Collection System,0,41.7481575,-71.1897684
+30,Westport,STAG—Clean Water State_x000D_Revolving Fund,959752,"Westport, MA",Town of Westport,Town of Westport for Trunk Sewer and Water Project,0,41.6220399,-71.0780195
+31,Tyngsborough,STAG—Clean Water State_x000D_Revolving Fund,480000,"Tyngsborough, MA",Tyngsborough Sewer Commission,Tyngsborough Sewer Commission for Sewer Capac-_x000D_ity Project,0,42.6761451,-71.4227726
+32,Amesbury,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Amesbury, MA",City of Amesbury,City of Amesbury for Water Main Upgrades,0,42.8579536,-70.9300921
+33,Mansfield,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Mansfield, MA",City of Attleboro,CityofAttleboroforCleaningandLiningLarge_x000D_WatermainnearWadingRiverWaterTreatment_x000D_Plant,0,42.0334326,-71.2189405
+34,Gardner,STAG—Drinking Water State_x000D_Revolving Fund,922832,"Gardner, MA",City of Gardner,City of Gardner for James Street Pump Station Up-_x000D_grades,0,42.5763523,-71.9952737
+35,Woburn,STAG—Drinking Water State_x000D_Revolving Fund,959757,"Woburn, MA",City of Woburn,City of Woburn for Horn Pond Treatment Plant PFAS_x000D_Removal Project,0,42.4792618,-71.1522766
+36,Bellingham,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Bellingham, MA",Town of Bellingham,Town of Bellingham for PFAS Treatment Project,0,42.0869493,-71.4746436
+37,Chester,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Manchester-By-The-_x000D_Sea, MA",Town of Manchester-By-The-Sea,Town of Manchester-By-The-Sea for PFAS Filtration_x000D_System Project,0,42.2791281,-72.9801282
+38,Attleboro,STAG—Drinking Water State_x000D_Revolving Fund,959752,"North Attleborough, MA",Town of North Attleborough,Town of North Attleborough for McKeon PFAS Treat-_x000D_ment Facility,1,41.9438129,-71.2806515
+39,Braintree,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Braintree, MA",Town of Randolph,TownofRandolphforTri-TownWaterTreatment_x000D_Plant Project,0,42.2205956,-71.0041229
+40,Scituate,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Scituate, MA",Town of Scituate,TownofScituateforScituateWaterTreatment_x000D_Plant Project,0,42.1924492,-70.7261966
+41,Uxbridge,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Uxbridge, MA",Town of Uxbridge,Town of Uxbridge for Elevated Water Storage Tank_x000D_and Booster Pumping Station Replacement,0,42.0768175,-71.6298483
+42,Wilmington,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Wilmington, MA",Town of Wilmington,Town of Wilmington for Water System Improvements,0,42.5464828,-71.1736669
+43,Wrentham,STAG—Drinking Water State_x000D_Revolving Fund,959752,"Wrentham, MA",Town of Wrentham,Town of Wrentham for Water Quality Improvements,0,42.0667652,-71.3281114
+44,Taunton,Highway Infrastructure Programs,1000000,MA,MA,"CityofTauntonWeirBridgeRecon-
+struction Project",1,41.9019257,-71.0931485
+45,Taunton,Highway Infrastructure Programs,1000000,MA,MA,"CityofTauntonDanforthSt.Bridge
+Reconstruction Project",1,41.9019257,-71.0931485
+46,Freetown,Highway Infrastructure Programs,500000,MA,MA,Freetown South Main Street Bridge,0,41.7950262,-71.0676389
+47,Medfield,Highway Infrastructure Programs,500000,MA,MA,"Medfield Pleasant Street Infrastructure
+Improvements",0,42.1865609,-71.30546
+49,Belmont,Highway Infrastructure Programs,1000000,MA,MA,Belmont Community Path,0,42.3959296,-71.1786655
+50,Hull,Highway Infrastructure Programs,850000,MA,MA,"Nantasket Beach Two-Way Traffic Flow
+Conversion",0,42.3020436,-70.9078243
+51,Somerville,Highway Infrastructure Programs,500000,MA,MA,"Reconstructionoftrafficsignalsat
+SeaStreetandMcGrathHighway
+along Southern Artery",0,42.3874119,-71.10039
+52,Worcester,Highway Infrastructure Programs,500000,MA,MA,"MillStreetCompleteStreetDesign
+Project",0,42.2625621,-71.8018877
+53,Hopkinton,Highway Infrastructure Programs,500000,MA,MA,"MainStreetCorridorImprovement
+Project",0,42.2288875,-71.5196439
+54,Adams,Highway Infrastructure Programs,1000000,MA,MA,North Adams Adventure Trail,0,42.6269809,-73.1155216
+55,Marion,Highway Infrastructure Programs,2000000,MA,MA,Mario Lucchesi Memorial Bridge Repair,0,41.7001043,-70.7628129
+56,Westminster,Highway Infrastructure Programs,700000,MA,MA,"WestMainStreetOverNonacoicus
+Brook Bridge Replacement",0,42.5447687,-71.9108454
+57,Wellesley,Transit Infrastructure Grants (TIG),500000,MA,Town of Wellesley,"WellesleyCommuterRailADACompli-
+ance Project",0,42.2964859,-71.2925571
+58,Lowell,Transit Infrastructure Grants (TIG),3000000,MA,Lowell Regional Transit Authority,"RehabilitationoftheCommuter / ADA
+Access Way at Gallagher Intermodal
+Transportation Center (GITC)",1,42.6414437,-71.3085329
+59,Boston,"PortInfrastructureDevelopmentPro-
+gram",1000000,MA,Massachusetts Port Authority,"NorthJettyBerthRevitalizationinthe
+Port of Boston",0,42.3554334,-71.060511
+60,Fall River,Economic Development Initiatives,1050000,MA,Town of Fall River,"FallRiverPleasantStreetNeighbor-
+hood Stabilization Plan Streetscapes
+Improvement Project",1,41.7019134,-71.1552733
+61,Franklin,Economic Development Initiatives,850000,MA,Town of Franklin,"Franklin Ridge Senior Affordable Hous-
+ing Project",0,42.5896205,-72.6110645
+62,Blackstone,Economic Development Initiatives,850000,MA,"Blackstone Valley Boys and Girls Club
+Inc.","Blackstone Valley Boys and Girls Club
+Stone House Renovation Project",0,42.0178352,-71.5411133
+63,Waltham,Economic Development Initiatives,1046103,MA,Waltham Boys & Girls Club Inc.,"WalthamBoysandGirlsClubHVAC
+Project",0,42.3756401,-71.2358004
+64,Malden,Economic Development Initiatives,1000000,MA,"TheGreaterMaldenAsianAmerican
+Community Coalition, Inc. GMAACC",Asian American Community Center,1,42.4263737,-71.0673127
+66,Winthrop,Economic Development Initiatives,125000,MA,Town of Winthrop,EB Newton,0,42.3746525,-70.9825807
+68,Bedford,Economic Development Initiatives,850000,MA,City of Medford,Hegner,0,42.4917301,-71.2817947
+69,Revere,Economic Development Initiatives,500000,MA,City of Revere,Riverside and Gibson Park Project,1,42.4094753,-71.0127394
+70,Malden,Economic Development Initiatives,500000,MA,City of Malden,Malden River Works Project,1,42.4263737,-71.0673127
+71,Wareham,Economic Development Initiatives,815000,MA,The Family Pantry—Damien’s Place,"RegionalFoodPantryFacility,
+Wareham, Plymouth County, Massa-
+chusetts",0,41.7626037,-70.7217017
+72,Carver,Economic Development Initiatives,1050000,MA,"Habitat for Humanity of Greater Plym-
+outh, Inc.","Housing Families in Need through Re-
+habilitation&Construction,Carver,
+Plymouth County, Massachusetts",0,41.8834363,-70.7625376
+73,Orleans,Economic Development Initiatives,434395,MA,"Cape Cod Village, Inc.","Outdoor Therapeutics for the Disabled,
+Orleans, Barnstable County, Massa-
+chusetts",1,41.7898313,-69.9897397
+74,Falmouth,Economic Development Initiatives,1000000,MA,"YoungMen’sChristianAssociationof
+Cape Cod","CommunityTrack&Gymnasium,Fal-
+mouth,BarnstableCounty,Massa-
+chusetts",1,41.5514979,-70.6147519
+75,New Bedford,Economic Development Initiatives,500000,MA,YWCA Southeastern Massachusetts,"YWCAResidentialServicesRenovation
+Project",0,41.6362152,-70.934205
+76,New Bedford,Economic Development Initiatives,800000,MA,"Boys & Girls Club of Greater New Bed-
+ford","WorkforceTrainingandDevelopment
+Center, City of New Bedford, Bristol
+County, Massachusetts",0,41.6362152,-70.934205
+77,Edgartown,Economic Development Initiatives,850000,MA,"MarthasVineyardBoys&GirlsClub
+Inc.","Safe & Modern Boys & Girls Club Fa-
+cility,Edgartown,DukesCounty,
+Massachusetts",0,41.3894198,-70.5129682
+78,Carver,Economic Development Initiatives,500000,MA,Pine Tree Village Residents Association,"CleanDrinkingWaterforAffordable
+Housing,Carver,PlymouthCounty,
+Massachusetts",0,41.8834363,-70.7625376
+79,Quincy,Economic Development Initiatives,3500000,MA,City of Quincy,Fire Station in Quincy,1,42.2509914,-71.0037374
+80,Boston,Economic Development Initiatives,1000000,MA,University of Massachusetts Boston,"OffshoreWindWorkforceDevelopment
+Center",0,42.3554334,-71.060511
+81,Abington,Economic Development Initiatives,1000000,MA,Town of Abington,"RestorationofMemorialBridgeatIs-
+land Grove Park",0,42.1048228,-70.9453218
+82,Brockton,Economic Development Initiatives,850000,MA,City of Brockton,Adams Garage Modernization Project,1,42.0834335,-71.0183787
+83,Boston,Economic Development Initiatives,850000,MA,YMCA of Greater Boston,"NewYMCAintheMaryEllenMcCor-
+mack Public Housing Community",0,42.3554334,-71.060511
+84,Norwood,Economic Development Initiatives,500000,MA,Town of Norwood,Meadow Brook Drainage Improvements,0,42.194543,-71.1994976
+85,Brockton,Economic Development Initiatives,500000,MA,Old Colony YMCA,"BuildingFutures:DowntownInner-City
+UrbanBrockton,MAYouthCenter
+Revitalization",1,42.0834335,-71.0183787
+86,Chester,Economic Development Initiatives,500000,MA,"BoysAndGirlsClubsofDorchester,
+Inc.",Dorchester Field House,0,42.2791281,-72.9801282
+87,Boston,Economic Development Initiatives,500000,MA,Camp Harbor View Foundation,"Camp Harbor View Foundation Capital
+Project,LongIsland,BostonHarbor
+Islands,CityofBoston,Massachu-
+setts, Suffolk County",0,42.3554334,-71.060511
+88,Worcester,Economic Development Initiatives,1000000,MA,"WorcesterCommunityHousingRe-
+sources, Inc.","OriolDrivePermanentSupportive
+Housing",1,42.2625621,-71.8018877
+89,Worcester,Economic Development Initiatives,700000,MA,YMCA of Central Massachusetts,"YMCA of Central Massachusetts Green-
+dale Airnasium",0,42.2625621,-71.8018877
+90,Leominster,Economic Development Initiatives,750000,MA,City of Leominster,"Leominster East Side Community Cen-
+ter",1,42.5267443,-71.7614891
+91,Worcester,Economic Development Initiatives,850000,MA,"New Garden Park, Inc.",Greendale Revitalization Initiative,0,42.2625621,-71.8018877
+92,Worcester,Economic Development Initiatives,500000,MA,"Regional Environmental Council, Inc.","CenterforUrbanFarmingandFood
+Security",0,42.2625621,-71.8018877
+93,Framingham,Economic Development Initiatives,500000,MA,MetroWest YMCA,"MetroWest YMCA Regional Early Learn-
+ing Center",0,42.2773177,-71.4165905
+94,Worcester,Economic Development Initiatives,500000,MA,Clark University,"Innovation&EntrepreneurshipCom-
+munity Engagement Center at Clark
+University",0,42.2625621,-71.8018877
+95,Amherst,Economic Development Initiatives,500000,MA,University of Massachusetts Amherst,"UMassAmherstWaterandEnergy
+Technology Center (WET Center)",0,42.3731948,-72.5198761
+96,Lynn,Economic Development Initiatives,1000000,MA,2Life Communities,Solimine House Village Center,0,42.466763,-70.9494939
+98,Lynn,Economic Development Initiatives,1000000,MA,LEO Inc.,"Renovation & Expansion of 156 Broad
+St., Lynn for a Dedicated Head Start
+Preschool Campus",1,42.466763,-70.9494939
+99,Essex,Economic Development Initiatives,850000,MA,"EssexNorthShoreAgriculturaland
+Technical School District","ExpandingAccesstoVeteranServices
+and Career and Technical Education
+in Massachusetts",0,42.6320389,-70.7828255
+100,Lynn,Economic Development Initiatives,1000000,MA,North Shore Community College,"LynnCampusScienceLabExpansion
+and Renovation",1,42.466763,-70.9494939
+101,Springfield,Economic Development Initiatives,3500000,MA,City of Springfield,"SpringfieldUnionStationStreetscape
+Upgrades",1,42.1018764,-72.5886727
+102,Springfield,Economic Development Initiatives,1050000,MA,American International College,"Center for Financial Literacy and Eco-
+nomic Prosperity at AIC",0,42.1018764,-72.5886727
+103,Springfield,Economic Development Initiatives,850000,MA,Western New England University,"Center for Next-Gen Workforce Develop-
+ment in Robotic Welding",0,42.1018764,-72.5886727
+104,Pittsfield,Economic Development Initiatives,850000,MA,City of Pittsfield,Pittsfield Fire Training Facility,1,42.451302,-73.260018
+105,Rowe,Economic Development Initiatives,750000,MA,Town of Rowe,Yankee Rowe Road,0,42.6952381,-72.8984799
+106,Springfield,Economic Development Initiatives,1000000,MA,Springfield Jewish Community Center,"TheSpringfieldJewishCommunity
+Center: Child Care Facility Improve-
+ment Project",1,42.1018764,-72.5886727
+107,Williamstown,Economic Development Initiatives,500000,MA,Town of Williamstown,"Williamstown Meetinghouse Rehabilita-
+tion Project",0,42.7135472,-73.2094566
+108,Boston,Economic Development Initiatives,1050000,MA,Boston Public Schools,"MadisonParkTechnicalVocational
+HighSchoolRedesignandRenova-
+tion",0,42.3554334,-71.060511
+109,Dorchester,Economic Development Initiatives,1000000,MA,"St. Mary’s Center for Women and Chil-
+dren","RenovationofSt.Mary’sCenterfor
+Young Parenting Living Program",0,42.301376000000005,-71.06127441375656
+110,Boston,Economic Development Initiatives,1000000,MA,Boston Housing Authority,Franklin Field Modernization,0,42.3554334,-71.060511
+112,Somerville,Economic Development Initiatives,850000,MA,City of Somerville,Highland Avenue Streetscape Project,0,42.3874119,-71.10039
+113,Boston,Economic Development Initiatives,425000,MA,Boston Chinatown Neighborhood Center,"EarlyEducationandChildCareCap-
+italRenovationsatBostonChina-
+town Neighborhood Center",0,42.3554334,-71.060511
+114,Cambridge,Economic Development Initiatives,250000,MA,Just A Start,"TheEconomicMobilityHubatRindge
+Commons",0,42.3656347,-71.1040018
+115,Mattapan,Economic Development Initiatives,500000,MA,2Life Communities,Brooke House Village Center,0,42.2723208,-71.0869953
+116,Billerica,Economic Development Initiatives,1500000,MA,Town of Billerica,Billerica Town Center Project,0,42.5584264,-71.268947
+117,Lowell,Economic Development Initiatives,1000000,MA,University of Massachusetts Lowell,Advanced Innovation Facility,1,42.6414437,-71.3085329
+119,Lowell,Economic Development Initiatives,1000000,MA,City of Lowell,Upper Merrimack Corridor Improvement,1,42.6414437,-71.3085329

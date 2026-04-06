@@ -1,0 +1,115 @@
+"City","Account","Amount","Recipient","Project","Subcommittee","Gateway","Year"
+"Deerfield","Rural Community Facilities Program",1000000,"Town of Deerfield","1888 Building Project","AG",0,24
+"Bernardston","Rural Community Facilities Program",1000000,"Town of Bernardston","Bernardston Fire Station","AG",0,24
+"Ashfield","Rural Community Facilities Program",1000000,"Double Edge Theatre Project, Inc.","Double Edge Theatre Community Center","AG",0,24
+"Goshen","Rural Community Facilities Program",1000000,"Town of Goshen","Goshen Highway Facility","AG",0,24
+"Chester","Rural Community Facilities Program",1000000,"Hilltown CDC","Hilltown CDC Food Hub","AG",0,24
+"Lee","Rural Community Facilities Program",1000000,"Town of Lee","LeeandStockbridgeCombinedPublicSafetyBuilding","AG",0,24
+"Southbridge","Rural Community Facilities Program",1000000,"Town of Southbridge","Southbridge Fire Station Construction","AG",0,24
+"Berlin","Rural Community Facilities Program",400000,"Town of Berlin","Public Safety Radio Project Phase III","AG",0,24
+"Boston","NIST—STRS",963000,"Northeastern University","Nubian Square Life Sciences Community Laboratory","CJS",0,24
+"Essex","OJP—Byrne",922000,"Roca, Inc.","Managing Trauma in Corrections (MTC)","CJS",0,24
+"Hingham","COPS Tech",963000,"South Shore Regional Emergency Communications_x000D_Center","SouthShoreRegionalEmergencyCommunications_x000D_Center Dispatch System Improvements Project","CJS",0,24
+"Melrose","Federal Assistance-PDM",1000000,"City of Melrose","LebanonandSylvanStreetStormwaterManage-_x000D_ment System","EWD",0,24
+"Sudbury","Federal Assistance-EOC",500000,"Town of Sudbury","Town of Sudbury Emergency Operations Center","EWD",0,24
+"Quincy","Federal Assistance-PDM",450000,"City of Quincy","Sea Wall along Manet Ave in Houghs Neck","EWD",1,24
+"Easton","Federal Assistance-EOC",200000,"Town of Easton","TownofEastonPublicSafetyPublicWorks_x000D_Facilities Replacement Project","EWD",0,24
+"Weymouth","Federal Assistance-PDM",1383069,"Weymouth","ClimateResilientNeighborhoodintheCoastal_x000D_Fort Point Road Community","EWD",0,24
+"Cambridge","Federal Assistance-PDM",1000000,"City of Cambridge","Cambridge Community Center Resilience Hub","EWD",0,24
+"Everett","Federal Assistance-PDM",123413,"City of Everett","Island End River Flood Resilience Project","EWD",1,24
+"Chelsea","Federal Assistance-PDM",1000000,"City of Chelsea","Mill Creek Resilience Project","EWD",1,24
+"Eastham","STAG—Clean Water State_x000D_Revolving Fund",959752,"City of Easthampton","CityofEasthamptonforWaterInfrastructureUp-_x000D_grade","IERA",0,24
+"Fall River","STAG—Clean Water State_x000D_Revolving Fund",959752,"City of Fall River","City of Fall River for Ferry Street Sewer Pump Sta-_x000D_tion Rehabilitation Project","IERA",1,24
+"Methuen","STAG—Clean Water State_x000D_Revolving Fund",959752,"City of Methuen, Department of Public Works","City of Methuen for Infrastructure and Drainage Im-_x000D_provements at Old Ferry Road Industrial Area","IERA",1,24
+"Salem","STAG—Clean Water State_x000D_Revolving Fund",959752,"City of Salem","City of Salem for Trunk Sewer Upgrades","IERA",1,24
+"Belchertown","STAG—Clean Water State_x000D_Revolving Fund",928000,"Pioneer Valley Planning Commission","PioneerValleyPlanningCommissionforTownof_x000D_Belchertown Water Project","IERA",0,24
+"Arlington","STAG—Clean Water State_x000D_Revolving Fund",959757,"Town of Arlington","TownofArlingtonforStormwaterManagement_x000D_Project","IERA",0,24
+"Barnstable","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Barnstable","Town of Barnstable for Centerville Village Sewer Ex-_x000D_pansion Project","IERA",1,24
+"Foxborough","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Foxborough","Town of Foxborough for Walnut Street Sewer Project","IERA",0,24
+"Norfolk","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Norfolk","TownofNorfolkforTownCenterPackageSewer_x000D_Plant","IERA",0,24
+"Spencer","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Spencer","TownofSpencerforSewerCollectionSystemUp-_x000D_grades","IERA",0,24
+"Swansea","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Swansea","Town of Swansea for Construction of Route 6 Cor-_x000D_ridor Sewer Collection System","IERA",0,24
+"Westport","STAG—Clean Water State_x000D_Revolving Fund",959752,"Town of Westport","Town of Westport for Trunk Sewer and Water Project","IERA",0,24
+"Tyngsborough","STAG—Clean Water State_x000D_Revolving Fund",480000,"Tyngsborough Sewer Commission","Tyngsborough Sewer Commission for Sewer Capac-_x000D_ity Project","IERA",0,24
+"Amesbury","STAG—Drinking Water State_x000D_Revolving Fund",959752,"City of Amesbury","City of Amesbury for Water Main Upgrades","IERA",0,24
+"Mansfield","STAG—Drinking Water State_x000D_Revolving Fund",959752,"City of Attleboro","CityofAttleboroforCleaningandLiningLarge_x000D_WatermainnearWadingRiverWaterTreatment_x000D_Plant","IERA",0,24
+"Gardner","STAG—Drinking Water State_x000D_Revolving Fund",922832,"City of Gardner","City of Gardner for James Street Pump Station Up-_x000D_grades","IERA",0,24
+"Woburn","STAG—Drinking Water State_x000D_Revolving Fund",959757,"City of Woburn","City of Woburn for Horn Pond Treatment Plant PFAS_x000D_Removal Project","IERA",0,24
+"Bellingham","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Bellingham","Town of Bellingham for PFAS Treatment Project","IERA",0,24
+"Chester","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Manchester-By-The-Sea","Town of Manchester-By-The-Sea for PFAS Filtration_x000D_System Project","IERA",0,24
+"Attleboro","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of North Attleborough","Town of North Attleborough for McKeon PFAS Treat-_x000D_ment Facility","IERA",1,24
+"Braintree","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Randolph","TownofRandolphforTri-TownWaterTreatment_x000D_Plant Project","IERA",0,24
+"Scituate","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Scituate","TownofScituateforScituateWaterTreatment_x000D_Plant Project","IERA",0,24
+"Uxbridge","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Uxbridge","Town of Uxbridge for Elevated Water Storage Tank_x000D_and Booster Pumping Station Replacement","IERA",0,24
+"Wilmington","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Wilmington","Town of Wilmington for Water System Improvements","IERA",0,24
+"Wrentham","STAG—Drinking Water State_x000D_Revolving Fund",959752,"Town of Wrentham","Town of Wrentham for Water Quality Improvements","IERA",0,24
+"Taunton","Highway Infrastructure Programs",1000000,"MA","CityofTauntonWeirBridgeReconstruction Project","THUD",1,24
+"Taunton","Highway Infrastructure Programs",1000000,"MA","CityofTauntonDanforthSt.BridgeReconstruction Project","THUD",1,24
+"Freetown","Highway Infrastructure Programs",500000,"MA","Freetown South Main Street Bridge","THUD",0,24
+"Medfield","Highway Infrastructure Programs",500000,"MA","Medfield Pleasant Street Infrastructure Improvements","THUD",0,24
+"Belmont","Highway Infrastructure Programs",1000000,"MA","Belmont Community Path","THUD",0,24
+"Hull","Highway Infrastructure Programs",850000,"MA","Nantasket Beach Two-Way Traffic Flow Conversion","THUD",0,24
+"Somerville","Highway Infrastructure Programs",500000,"MA","ReconstructionoftrafficsignalsatSeaStreetandMcGrathHighwayalong Southern Artery","THUD",0,24
+"Worcester","Highway Infrastructure Programs",500000,"MA","MillStreetCompleteStreetDesignProject","THUD",0,24
+"Hopkinton","Highway Infrastructure Programs",500000,"MA","MainStreetCorridorImprovementProject","THUD",0,24
+"Adams","Highway Infrastructure Programs",1000000,"MA","North Adams Adventure Trail","THUD",0,24
+"Marion","Highway Infrastructure Programs",2000000,"MA","Mario Lucchesi Memorial Bridge Repair","THUD",0,24
+"Westminster","Highway Infrastructure Programs",700000,"MA","WestMainStreetOverNonacoicusBrook Bridge Replacement","THUD",0,24
+"Wellesley","Transit Infrastructure Grants (TIG)",500000,"Town of Wellesley","WellesleyCommuterRailADACompli-ance Project","THUD",0,24
+"Lowell","Transit Infrastructure Grants (TIG)",3000000,"Lowell Regional Transit Authority","RehabilitationoftheCommuter / ADAAccess Way at Gallagher IntermodalTransportation Center (GITC)","THUD",1,24
+"Boston","PortInfrastructureDevelopmentProgram",1000000,"Massachusetts Port Authority","NorthJettyBerthRevitalizationinthePort of Boston","THUD",0,24
+"Fall River","Economic Development Initiatives",1050000,"Town of Fall River","FallRiverPleasantStreetNeighbor-hood Stabilization Plan StreetscapesImprovement Project","THUD",1,24
+"Franklin","Economic Development Initiatives",850000,"Town of Franklin","Franklin Ridge Senior Affordable Hous-ing Project","THUD",0,24
+"Blackstone","Economic Development Initiatives",850000,"Blackstone Valley Boys and Girls ClubInc.","Blackstone Valley Boys and Girls ClubStone House Renovation Project","THUD",0,24
+"Waltham","Economic Development Initiatives",1046103,"Waltham Boys & Girls Club Inc.","WalthamBoysandGirlsClubHVACProject","THUD",0,24
+"Malden","Economic Development Initiatives",1000000,"TheGreaterMaldenAsianAmericanCommunity Coalition, Inc. GMAACC","Asian American Community Center","THUD",1,24
+"Winthrop","Economic Development Initiatives",125000,"Town of Winthrop","EB Newton","THUD",0,24
+"Bedford","Economic Development Initiatives",850000,"City of Medford","Hegner","THUD",0,24
+"Revere","Economic Development Initiatives",500000,"City of Revere","Riverside and Gibson Park Project","THUD",1,24
+"Malden","Economic Development Initiatives",500000,"City of Malden","Malden River Works Project","THUD",1,24
+"Wareham","Economic Development Initiatives",815000,"The Family Pantry—Damien’s Place","RegionalFoodPantryFacility,Wareham, Plymouth County, Massa-chusetts","THUD",0,24
+"Carver","Economic Development Initiatives",1050000,"Habitat for Humanity of Greater Plym-outh, Inc.","Housing Families in Need through Re-habilitation&Construction,Carver,Plymouth County, Massachusetts","THUD",0,24
+"Orleans","Economic Development Initiatives",434395,"Cape Cod Village, Inc.","Outdoor Therapeutics for the Disabled,Orleans, Barnstable County, Massa-chusetts","THUD",1,24
+"Falmouth","Economic Development Initiatives",1000000,"YoungMen’sChristianAssociationofCape Cod","CommunityTrack&Gymnasium,Fal-mouth,BarnstableCounty,Massa-chusetts","THUD",1,24
+"New Bedford","Economic Development Initiatives",500000,"YWCA Southeastern Massachusetts","YWCAResidentialServicesRenovationProject","THUD",0,24
+"New Bedford","Economic Development Initiatives",800000,"Boys & Girls Club of Greater New Bed-ford","WorkforceTrainingandDevelopmentCenter, City of New Bedford, BristolCounty, Massachusetts","THUD",0,24
+"Edgartown","Economic Development Initiatives",850000,"MarthasVineyardBoys&GirlsClubInc.","Safe & Modern Boys & Girls Club Facility,Edgartown,DukesCounty,Massachusetts","THUD",0,24
+"Carver","Economic Development Initiatives",500000,"Pine Tree Village Residents Association","CleanDrinkingWaterforAffordableHousing,Carver,PlymouthCounty,Massachusetts","THUD",0,24
+"Quincy","Economic Development Initiatives",3500000,"City of Quincy","Fire Station in Quincy","THUD",1,24
+"Boston","Economic Development Initiatives",1000000,"University of Massachusetts Boston","OffshoreWindWorkforceDevelopmentCenter","THUD",0,24
+"Abington","Economic Development Initiatives",1000000,"Town of Abington","RestorationofMemorialBridgeatIs-land Grove Park","THUD",0,24
+"Brockton","Economic Development Initiatives",850000,"City of Brockton","Adams Garage Modernization Project","THUD",1,24
+"Boston","Economic Development Initiatives",850000,"YMCA of Greater Boston","NewYMCAintheMaryEllenMcCormack Public Housing Community","THUD",0,24
+"Norwood","Economic Development Initiatives",500000,"Town of Norwood","Meadow Brook Drainage Improvements","THUD",0,24
+"Brockton","Economic Development Initiatives",500000,"Old Colony YMCA","BuildingFutures:DowntownInner-CityUrbanBrockton,MAYouthCenterRevitalization","THUD",1,24
+"Chester","Economic Development Initiatives",500000,"BoysAndGirlsClubsofDorchester,Inc.","Dorchester Field House","THUD",0,24
+"Boston","Economic Development Initiatives",500000,"Camp Harbor View Foundation","Camp Harbor View Foundation CapitalProject,LongIsland,BostonHarborIslands,CityofBoston,Massachusetts, Suffolk County","THUD",0,24
+"Worcester","Economic Development Initiatives",1000000,"WorcesterCommunityHousingResources, Inc.","OriolDrivePermanentSupportiveHousing","THUD",1,24
+"Worcester","Economic Development Initiatives",700000,"YMCA of Central Massachusetts","YMCA of Central Massachusetts Green-dale Airnasium","THUD",0,24
+"Leominster","Economic Development Initiatives",750000,"City of Leominster","Leominster East Side Community Cen-ter","THUD",1,24
+"Worcester","Economic Development Initiatives",850000,"New Garden Park, Inc.","Greendale Revitalization Initiative","THUD",0,24
+"Worcester","Economic Development Initiatives",500000,"Regional Environmental Council, Inc.","CenterforUrbanFarmingandFoodSecurity","THUD",0,24
+"Framingham","Economic Development Initiatives",500000,"MetroWest YMCA","MetroWest YMCA Regional Early Learn-ing Center","THUD",0,24
+"Worcester","Economic Development Initiatives",500000,"Clark University","Innovation&EntrepreneurshipCom-munity Engagement Center at ClarkUniversity","THUD",0,24
+"Amherst","Economic Development Initiatives",500000,"University of Massachusetts Amherst","UMassAmherstWaterandEnergyTechnology Center (WET Center)","THUD",0,24
+"Lynn","Economic Development Initiatives",1000000,"2Life Communities","Solimine House Village Center","THUD",0,24
+"Lynn","Economic Development Initiatives",1000000,"LEO Inc.","Renovation & Expansion of 156 BroadSt., Lynn for a Dedicated Head StartPreschool Campus","THUD",1,24
+"Essex","Economic Development Initiatives",850000,"EssexNorthShoreAgriculturalandTechnical School District","ExpandingAccesstoVeteranServicesand Career and Technical Educationin Massachusetts","THUD",0,24
+"Lynn","Economic Development Initiatives",1000000,"North Shore Community College","LynnCampusScienceLabExpansionand Renovation","THUD",1,24
+"Springfield","Economic Development Initiatives",3500000,"City of Springfield","SpringfieldUnionStationStreetscapeUpgrades","THUD",1,24
+"Springfield","Economic Development Initiatives",1050000,"American International College","Center for Financial Literacy and Economic Prosperity at AIC","THUD",0,24
+"Springfield","Economic Development Initiatives",850000,"Western New England University","Center for Next-Gen Workforce Development in Robotic Welding","THUD",0,24
+"Pittsfield","Economic Development Initiatives",850000,"City of Pittsfield","Pittsfield Fire Training Facility","THUD",1,24
+"Rowe","Economic Development Initiatives",750000,"Town of Rowe","Yankee Rowe Road","THUD",0,24
+"Springfield","Economic Development Initiatives",1000000,"Springfield Jewish Community Center","TheSpringfieldJewishCommunityCenter: Child Care Facility Improvement Project","THUD",1,24
+"Williamstown","Economic Development Initiatives",500000,"Town of Williamstown","Williamstown Meetinghouse Rehabilitation Project","THUD",0,24
+"Boston","Economic Development Initiatives",1050000,"Boston Public Schools","MadisonParkTechnicalVocationalHighSchoolRedesignandRenovation","THUD",0,24
+"Dorchester","Economic Development Initiatives",1000000,"St. Mary’s Center for Women and Children","RenovationofSt.Mary’sCenterforYoung Parenting Living Program","THUD",0,24
+"Boston","Economic Development Initiatives",1000000,"Boston Housing Authority","Franklin Field Modernization","THUD",0,24
+"Somerville","Economic Development Initiatives",850000,"City of Somerville","Highland Avenue Streetscape Project","THUD",0,24
+"Boston","Economic Development Initiatives",425000,"Boston Chinatown Neighborhood Center","EarlyEducationandChildCareCapitalRenovationsatBostonChinatown Neighborhood Center","THUD",0,24
+"Cambridge","Economic Development Initiatives",250000,"Just A Start","TheEconomicMobilityHubatRindgeCommons","THUD",0,24
+"Mattapan","Economic Development Initiatives",500000,"2Life Communities","Brooke House Village Center","THUD",0,24
+"Billerica","Economic Development Initiatives",1500000,"Town of Billerica","Billerica Town Center Project","THUD",0,24
+"Lowell","Economic Development Initiatives",1000000,"University of Massachusetts Lowell","Advanced Innovation Facility","THUD",1,24
+"Lowell","Economic Development Initiatives",1000000,"City of Lowell","Upper Merrimack Corridor Improvement","THUD",1,24
